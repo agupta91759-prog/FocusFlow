@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FocusFlow AI — Gamified Productivity & Learning</title>
+  <meta name="description" content="FocusFlow AI is your intelligent productivity companion. Smart tasks, AI-powered notes, flashcards, quizzes, Pomodoro timer, and gamified progress tracking." />
+  <meta name="theme-color" content="#6c3ce0" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="/src/styles/design-system.css" />
+  <link rel="stylesheet" href="/src/styles/components.css" />
+  <link rel="stylesheet" href="/src/styles/layouts.css" />
+</head>
+<body>
+  <div id="app">
+    <div class="app-loading">
+      <div class="loading-logo">
+        <div class="loading-orb"></div>
+        <h1 class="loading-title">FocusFlow<span class="accent">AI</span></h1>
+        <p class="loading-subtitle">Powering up your productivity...</p>
+      </div>
+    </div>
+  </div>
+
+  <canvas id="confetti-canvas"></canvas>
+
+  <div id="toast-container"></div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
